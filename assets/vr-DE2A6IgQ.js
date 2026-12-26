@@ -1,0 +1,1 @@
+import{n,t}from"./tool-DbeWbe88.js";var e=e=>t(e,n);export{e as default};
