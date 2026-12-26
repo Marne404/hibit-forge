@@ -1,0 +1,1 @@
+import{t}from"./tool-DW8k5Xut.js";import{a as e}from"./build-DFOoowAA.js";var n=n=>t(n,e);export{n as default};
