@@ -1,0 +1,1 @@
+import{t}from"./tool-BkXtYNDy.js";import{a as e}from"./build-BUV814JD.js";var n=n=>t(n,e);export{n as default};
