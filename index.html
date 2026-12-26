@@ -3,14 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0d0a0b">
-<link rel="icon" href="data:,">
 <title>Hi-Bit Forge</title>
+<meta name="description" content="A VR game for Meta Quest, played in the browser: dig ore out of the rock with your own two hands.">
+<meta name="theme-color" content="#0d0a0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hi-Bit Forge">
+<meta property="og:description" content="A VR game for Meta Quest, played in the browser: dig ore out of the rock with your own two hands.">
+<meta property="og:url" content="https://marne404.github.io/hibit-forge/">
+<meta property="og:image" content="https://marne404.github.io/hibit-forge/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pickaxe of iron and lava, driven into dark rock with a seam of ore, beside the words Hi-Bit Forge.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./icon.png" type="image/png"><link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="preload" href="./assets/scene-NQ9ETzUB.webp" as="image" type="image/webp"><link rel="preload" href="./assets/jersey-10-latin-400-normal-DrL73VYW.woff2" as="font" type="font/woff2" crossorigin>
 <style>html,body{color-scheme:dark;background:#0d0a0b;height:100%;margin:0}</style>
-  <script type="module" crossorigin src="./assets/index-BwHJc9QQ.js"></script>
+<script>
+// Everything on this page is measured in the pixels of its picture. k: CSS pixels in one of them, always a whole number of real ones (s); f: size of the small writing, whose own pixels are whole too
+window.fit = () => {
+  const d = window.devicePixelRatio || 1, W = innerWidth * d, H = innerHeight * d, s = Math.max(1, Math.ceil(W / 866), Math.min(Math.round(Math.sqrt((W * H) / 230400)), Math.floor(W / 284))), f = Math.max(Math.round(d * 1.1), Math.round(s * 0.7), 1), css = document.documentElement.style;
+  css.setProperty('--k', `${s / d}px`); css.setProperty('--f', `${(18.2857 * f) / d}px`); return { w: Math.ceil(W / s), h: Math.ceil(H / s), k: s / d };
+}; fit();
+</script>
+  <script type="module" crossorigin src="./assets/index-BZuhH03R.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-Tajvzt7p.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BJFp9K56.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CIT-en8K.css">
 </head>
 <body>
+<canvas class="scene" aria-hidden="true"></canvas>
+<main class="start">
+  <h1 class="logo">Hi-Bit Forge</h1>
+  <p class="line">A mine, a pickaxe, your two hands.</p>
+  <div class="go">
+    <button class="vr" type="button" hidden>Enter VR</button>
+    <p class="other">Open this page in the browser<br>of your Meta Quest: <b class="address"></b></p>
+  </div>
+  <p class="news" hidden></p>
+  <ul class="how" aria-label="Controls">
+    <li><i></i><span>Grip: take<br>and let go</span></li>
+    <li><i></i><span>Left stick:<br>walk</span></li>
+    <li><i></i><span>Right stick:<br>turn</span></li>
+    <li><i></i><span>Let go behind<br>you to stow it</span></li>
+    <li><i></i><span>Ore goes into<br>the pouch</span></li>
+  </ul>
+</main>
+<script>if (!navigator.xr) document.querySelector('.go').dataset.vr = 'no';</script>
 </body>
 </html>

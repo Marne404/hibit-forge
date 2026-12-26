@@ -1,0 +1,1 @@
+var e={floor:`#1f1a19`,far:`#0d0a0b`,line:`#080506`,lineStrength:.62,beam:[1,.78,.54],glow:[1,.27,.06],without:[]};export{e as t};
