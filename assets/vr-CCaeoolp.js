@@ -1,0 +1,1 @@
+import{t}from"./tool-BG6IreGe.js";import{o as e}from"./build-DwvF8oxi.js";var n=n=>t(n,e);export{n as default};
