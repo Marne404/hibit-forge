@@ -2,7 +2,7 @@
 
 A VR game in the making for the Meta Quest: dig ore out of the rock with a pickaxe of lava, later melt it, forge weapons and defend yourself with them. Play the newest version in the browser of the headset: https://marne404.github.io/hibit-forge/
 
-This is the built game, version 1.7.2.
+This is the built game, version 1.7.3.
 
 ## License
 

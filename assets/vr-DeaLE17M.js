@@ -1,0 +1,1 @@
+import{t}from"./tool-CLVg53h5.js";import{r as e}from"./magma-DLtitZFz.js";var n=n=>t(n,e);export{n as default};
