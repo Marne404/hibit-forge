@@ -1,0 +1,1 @@
+import{t}from"./voice-CMUV-6nA.js";var e=t({loose:!0,air:.9});export{e as default};
