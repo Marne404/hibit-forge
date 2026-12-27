@@ -1,0 +1,1 @@
+import{t}from"./tool-rpaVuLeK.js";import{i as e}from"./magma-SmZ0d0Jj.js";var n=n=>t(n,e);export{n as default};

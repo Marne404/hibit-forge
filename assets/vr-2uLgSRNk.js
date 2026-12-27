@@ -1,1 +1,0 @@
-import{t}from"./tool-hLX5B52j.js";import{r as e}from"./frost-BHvqHrWc.js";var n=n=>t(n,e);export{n as default};
