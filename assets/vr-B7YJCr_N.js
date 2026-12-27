@@ -1,0 +1,1 @@
+import{t}from"./tool-O6jz4a4H.js";import{n}from"./iron-Dim28baB.js";var e=e=>t(e,n);export{e as default};
